@@ -45,6 +45,6 @@ finally:
 
 #name error
 try:
- print(student)   
+   print("student")   
 except NameError:
    print("this variable not found")
